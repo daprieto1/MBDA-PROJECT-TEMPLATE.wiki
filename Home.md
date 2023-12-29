@@ -15,4 +15,4 @@ _Nombre de los responsables del documento_
 
 |Pull Request|Fecha|Descripción|
 |----------------|-------------------------------|-------------------------------|
-|[T1:[Test]](https://github.com/daprieto1/MBDA-PROJECT-TEMPLATE/pull/1)|28/12/2023|Descrición corta del Pull Request|
+|[T1:[Test]](https://github.com/daprieto1/MBDA-PROJECT-TEMPLATE/pull/1)|28/12/2023|Descripción corta del Pull Request|
